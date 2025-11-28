@@ -8,6 +8,9 @@ body {
 	font-family: 'Work Sans', sans-serif;
 	font-style: normal;
 }
+.wrapper {
+	overflow: hidden;
+}
 /* .container {
 	max-width: 1194px;
 	margin: 0 auto;
@@ -18,6 +21,10 @@ header {
 	z-index: 99;
 	background: #ffd700;
 	border-bottom: 10px solid #1e1e1e;
+}
+header .container {
+	max-width: 1500px;
+	margin: 0 auto;
 }
 .header {
 	overflow: hidden;
@@ -741,16 +748,33 @@ footer::after {
 	z-index: 0;
 }
 footer .footerContent {
+	position: relative;
+	padding-left: 90px;
 	display: flex;
 	align-items: flex-start;
 	justify-content: flex-end;
+	flex-wrap: wrap;
 }
-footer .footerContent .footerMenu {
-	display: flex;
-	align-items: center;
-	justify-content: flex-start;
-	flex-direction: column;
-	flex: 0 0 30%;
+footer .contactContent {
+	position: absolute;
+	right: 0;
+	top: 0;
+}
+footer .menuItem {
+	flex: 0 0 35%;
+}
+footer .menuItem:nth-child(2) {
+	flex: 0 0 65%;
+}
+
+footer .menuItem:nth-child(4) {
+	flex: 0 0 65%;
+}
+footer .menuItem:nth-child(1) {
+	margin-bottom: 55.24px;
+}
+footer .menuItem:nth-child(3) {
+	margin-bottom: 55.24px;
 }
 footer .footerContent .contact {
 	display: flex;
@@ -788,13 +812,7 @@ footer .footerContent ul li a {
 footer .footerContent ul li a:hover {
 	color: #4819e1;
 }
-footer .menuContent.first .menuItem:first-child {
-	margin-bottom: 55.23px;
-}
-footer .menuContent.second .menuItem:first-child {
-	margin-bottom: 55.23px;
-}
-footer .menuContent.second p.footerInfo {
+footer .menuItem p.footerInfo {
 	max-width: 160px;
 	color: var(--Miscellaneous-Keyboards-Keys, #141414);
 	font-size: 14px;
@@ -802,20 +820,20 @@ footer .menuContent.second p.footerInfo {
 	line-height: 110%; /* 15.4px */
 	letter-spacing: -0.63px;
 }
-footer .contact .contactTitle {
+footer .contactContent .contactTitle {
 	color: #000;
 	font-size: 25px;
 	font-weight: 600;
 	line-height: 100%; /* 25px */
 }
-footer .contact .locationInfo {
+footer .contactContent .locationInfo {
 	display: flex;
 	align-items: flex-start;
 	justify-content: flex-start;
 	gap: 10px;
 	margin-bottom: -10px;
 }
-footer .contact .number a {
+footer .contactContent .number a {
 	transition: all 0.3s ease;
 	text-decoration: none;
 	display: inline-block;
@@ -826,17 +844,17 @@ footer .contact .number a {
 	letter-spacing: -0.63px;
 	margin-bottom: 40px;
 }
-footer .contact .number a:hover {
+footer .contactContent .number a:hover {
 	color: #4819e1;
 }
-footer .contact .socialNetworks h4 {
+footer .contactContent .socialNetworks h4 {
 	color: #000;
 	font-size: 18px;
 	font-weight: 400;
 	line-height: 100%; /* 18px */
 	margin-bottom: 0;
 }
-footer .contact .agency {
+footer .contactContent .agency {
 	max-width: 285px;
 	color: #000;
 	font-size: 14px;

@@ -1,0 +1,837 @@
+@media (max-width: 1440px) {
+}
+
+@media (max-width: 1400px) {
+	header .logo img {
+		width: 100%;
+		object-fit: cover;
+	}
+	header .header.row {
+		justify-content: space-between;
+	}
+	header nav.navbarMenu {
+		flex: 0 0 30%;
+		width: 40%;
+	}
+	.working .cards .card {
+		flex: 0 0 45%;
+	}
+	.working .cards .card img {
+		width: 90%;
+	}
+	.working .cards .card:nth-child(3) img {
+		position: relative;
+		top: 30px;
+	}
+	.services .servicesContent.row {
+		gap: 20px;
+		display: flex;
+		align-items: stretch;
+		justify-content: space-between;
+	}
+	.services .rightContnet.card.col-6 {
+		flex: 0 0 45%;
+	}
+	.services .leftContent.col-6 {
+		flex: 0 0 45%;
+	}
+	.services .leftContent.col-6 img {
+		width: 100%;
+		object-fit: cover;
+	}
+}
+
+@media (max-width: 1200px) {
+	header .headerBtn a {
+		font-size: 28px;
+	}
+	header nav ul li a {
+		font-size: 24px;
+	}
+	.banner .bannerContent .bannerTitle {
+		font-size: 60px;
+	}
+	.banner .text {
+		font-size: 24px;
+	}
+	.banner .bannerBtn a {
+		font-size: 32px;
+	}
+	.info .infoContent .infoTitle {
+		font-size: 32px;
+		letter-spacing: -2px;
+	}
+	.info .infoContent .infoText {
+		font-size: 18px;
+	}
+	.aboutUs .sectionTitle {
+		font-size: 48px;
+		letter-spacing: -2px;
+	}
+	.aboutUs .textContent h4 {
+		font-size: 32px;
+	}
+	.aboutUs .aboutContent .data h1 {
+		font-size: 76px;
+	}
+	.aboutUs .aboutUsBtn a {
+		font-size: 32px;
+	}
+	.working .sectionTitle h2 {
+		font-size: 60px;
+	}
+	.working .card .cardTitle {
+		font-size: 24px;
+	}
+	.working .card .cardText {
+		font-size: 18px;
+		letter-spacing: 0;
+	}
+	.notification .notificationContent {
+		font-size: 22px;
+	}
+	.services .servicesContent .title {
+		font-size: 32px;
+	}
+	.services .servicesContent .cardBtn a {
+		font-size: 28px;
+	}
+	.amenities .sectionTitle h2 {
+		font-size: 36px;
+	}
+	.amenities .cardItem h4 {
+		font-size: 21px;
+	}
+	.amenities .sectionInfo h6 {
+		font-size: 21px;
+	}
+	.amenities .sectionBtn a {
+		font-size: 32px;
+	}
+	footer .footerContent {
+		padding-left: 0;
+	}
+	footer::after {
+		left: -100px;
+	}
+	footer .contactContent {
+		width: 30%;
+	}
+}
+
+@media (max-width: 992px) {
+	footer .contactContent {
+		width: 30%;
+	}
+	.container {
+		max-width: 90%;
+		margin: 0 auto;
+	}
+	header nav ul li a {
+		font-size: 20px;
+	}
+	header nav ul li {
+		margin-right: 30px;
+	}
+	header .headerBtn a {
+		padding: 10px 20px;
+		font-size: 21px;
+	}
+	.banner .bannerContent .bannerTitle {
+		font-size: 48px;
+		letter-spacing: 0;
+	}
+	.banner .bannerImg img {
+		width: 500px;
+	}
+	.banner .bannerImg .backImg img {
+		width: 250px;
+	}
+	.banner .bannerImg::before {
+		right: -280px;
+	}
+	.banner .text {
+		font-size: 21px;
+	}
+	.working .sectionTitle h2 {
+		font-size: 48px;
+		letter-spacing: 0;
+	}
+	.notification::after {
+		top: -80px;
+		right: -10px;
+		z-index: 999;
+	}
+	.notification .notificationContent {
+		font-size: 18px;
+	}
+	.services .servicesContent .title {
+		font-size: 24px;
+	}
+	.services .servicesContent p.info {
+		font-size: 16px;
+	}
+	.amenities .sectionInfo h6 {
+		font-size: 18px;
+		letter-spacing: 1px;
+	}
+	.working .cards .card {
+		flex: 0 0 45%;
+		flex-direction: column;
+		display: flex;
+		align-items: stretch;
+		justify-content: space-between;
+		padding: 15px 20px;
+	}
+	.working .card .cardImgTitle.row {
+		width: 100%;
+		position: relative;
+		display: flex;
+		align-items: flex-start;
+		justify-content: space-between;
+	}
+	.working .card .cardTitle {
+		max-width: 100%;
+	}
+	.working .cards .card img {
+		width: 100%;
+		object-fit: cover;
+	}
+	.working .cardImg.col-lg-5 {
+		flex: 0 0 35%;
+		position: relative;
+		top: 0;
+		right: 0;
+	}
+	.working .card .cardInfo.col-lg-7 {
+		flex: 0 0 60%;
+		max-width: 60%;
+	}
+	.amenities .amenitiesContent .cardItem {
+		padding: 20px 25px;
+	}
+	.amenities .cardItem h4 {
+		font-size: 18px;
+		width: 80%;
+	}
+	.amenities .contentFirst:nth-child(2) .cardItem h4 {
+		font-size: 18px;
+		width: 60%;
+	}
+	.amenities .contentFirst:nth-child(2) .cardItem img {
+		position: relative;
+	}
+	.amenities .lastContent .title {
+		font-size: 18px;
+	}
+}
+
+@media (max-width: 768px) {
+	.container {
+		max-width: 90%;
+		margin: 0 auto;
+	}
+	header .header.row {
+		align-items: center;
+	}
+	header .logo.col-md-2.col-lg-2 {
+		flex: 0 0 18%;
+	}
+	header nav.navbarMenu {
+		flex: 0 0 35%;
+	}
+	header .headerBtn.col-md-4.col-lg-4 {
+		flex: 0 0 22%;
+	}
+	header .headerBtn a {
+		border-radius: 15px;
+		width: 100%;
+		padding: 10px 5px;
+		font-size: 16px;
+	}
+	header nav ul li {
+		margin-right: 20px;
+	}
+	header nav ul li a {
+		font-size: 20px;
+		font-weight: 400;
+	}
+	.banner .bannerContent.row {
+		flex-wrap: nowrap;
+		display: flex;
+		align-items: flex-start;
+		justify-content: space-between;
+	}
+	.banner .bannerImg img {
+		width: 400px;
+	}
+	.banner .bannerInfo {
+		flex: 0 0 30%;
+	}
+	.banner .bannerImg {
+		flex: 0 0 40%;
+	}
+	.banner .bannerBtn a {
+		border-radius: 15px;
+		font-size: 24px;
+	}
+	.banner .bannerContent .bannerTitle {
+		font-size: 32px;
+	}
+	.banner .text {
+		font-size: 16px;
+	}
+	.info .infoContent {
+		padding: 18px 17px 17px 35px;
+		border: 5px dashed #000;
+	}
+	.info .infoContent .infoTitle {
+		line-height: 32px;
+	}
+	.aboutUs .aboutContent.row {
+		margin-bottom: 100px;
+		width: 100%;
+		display: flex;
+		align-items: flex-start;
+		justify-content: space-between;
+		position: relative;
+	}
+	.aboutUs .aboutContent.row .img.col-md-3 {
+		position: absolute;
+		top: -80px;
+		right: -300px;
+		flex: 0 0 40%;
+	}
+	.aboutUs .aboutContent.row .itextContent.col-md-6 {
+		flex: 0 0 100%;
+	}
+	.aboutUs .aboutContent.row .data.col-md-3 {
+		margin-bottom: 30px;
+		flex: 0 0 50%;
+	}
+	.amenities .amenitiesContent .cardItem {
+		border-radius: 15px;
+	}
+	.working .cards .card {
+		border-radius: 15px;
+		flex: 0 0 100%;
+		gap: 20px;
+		flex-direction: column;
+		display: flex;
+		align-items: stretch;
+		justify-content: space-between;
+	}
+	.working .card .cardImgTitle.row {
+		width: 100%;
+		position: relative;
+		display: flex;
+		align-items: flex-start;
+		justify-content: space-between;
+	}
+	.working .cards .card img {
+		width: 100%;
+		object-fit: cover;
+	}
+	.working .cardImg.col-lg-5 {
+		flex: 0 0 30%;
+		position: relative;
+		top: 0;
+		right: 0;
+	}
+	.working .card .cardInfo.col-lg-7 {
+		flex: 0 0 60%;
+		max-width: 60%;
+	}
+	.services .servicesContent .title {
+		font-size: 21px;
+	}
+	.services .servicesContent .rightContnet {
+		border-radius: 15px;
+		flex: 0 0 50%;
+		padding: 25px 20px 25px 25px;
+	}
+	.services .servicesContent .cardBtn {
+		max-width: 100%;
+	}
+	.services .servicesContent .cardBtn a {
+		font-size: 21px;
+		padding: 10px 15px;
+	}
+	.amenities .sectionTitle h2 {
+		letter-spacing: 0;
+	}
+	.amenities .contentFirst {
+		flex: 0 0 48%;
+	}
+	.amenities .amenitiesContent {
+		flex-wrap: wrap;
+	}
+	.amenities .lastContent {
+		border-radius: 15px;
+		margin-top: 29.3px;
+		flex: 0 0 100%;
+		height: 200px;
+		justify-content: center;
+		align-items: center;
+	}
+	.amenities .lastContent .title {
+		font-size: 25px;
+	}
+	.amenities .sectionInfo h6 {
+		font-size: 20px;
+	}
+	.amenities .sectionInfo {
+		border-radius: 15px;
+	}
+	.aboutUs::after {
+		left: -50px;
+	}
+	footer::after {
+		left: -30px;
+		width: 61px;
+		height: 60px;
+	}
+	footer .menuItem:nth-child(1) {
+		order: 1;
+		margin-bottom: 55.24px;
+		flex: 0 0 32%;
+	}
+	footer .menuItem:nth-child(2) {
+		order: 3;
+		flex: 0 0 32%;
+		margin-bottom: 55.24px;
+	}
+	footer .menuItem:nth-child(3) {
+		order: 2;
+		margin-bottom: 55.24px;
+		flex: 0 0 32%;
+	}
+	footer .menuItem:nth-child(4) {
+		order: 4;
+		flex: 0 0 32%;
+	}
+	footer .contactContent {
+		order: 5;
+		position: relative;
+		flex: 0 0 64%;
+	}
+	footer .contactContent .socialNetworks {
+		display: none;
+	}
+	footer .footerContent {
+		justify-content: space-between;
+	}
+	footer .container {
+		max-width: 90%;
+		margin: 0 auto;
+	}
+	footer {
+		padding: 23px 0;
+	}
+}
+
+@media (max-width: 576px) {
+	footer .menuItem:nth-child(1) {
+		margin-bottom: 0;
+	}
+	footer .menuItem:nth-child(2) {
+		margin-bottom: 0;
+	}
+	footer .menuItem:nth-child(3) {
+		flex: 0 0 34%;
+		margin-bottom: 0;
+	}
+	footer .menuItem:nth-child(4) {
+		margin-bottom: 0;
+	}
+	footer .conttainer {
+		max-width: 95%;
+	}
+	footer .contactContent .locationInfo {
+		margin-bottom: -20px;
+	}
+	.footer .telegramWhatsApp a {
+		position: relative;
+		top: -15px;
+		display: inline-block;
+	}
+	.footer .telegramWhatsApp a img {
+		width: 27px;
+	}
+	footer .contactContent .number a {
+		font-size: 10px;
+		font-weight: 500;
+		line-height: 110%; /* 11px */
+		letter-spacing: -0.45px;
+		margin-bottom: 0;
+	}
+	footer .location {
+		margin-bottom: 0;
+		font-size: 10px;
+		font-weight: 500;
+		line-height: 110%; /* 11px */
+		letter-spacing: -0.45px;
+	}
+	footer .contactContent .contactTitle {
+		font-size: 15px;
+		font-weight: 600;
+		line-height: 100%; /* 15px */
+	}
+	footer .menuItem .menuTitle {
+		margin-bottom: 40px;
+		font-size: 15px;
+		font-weight: 600;
+		line-height: 100%; /* 15px */
+	}
+	footer .menuItem p.footerInfo {
+		max-width: 54.6px;
+		font-size: 10px;
+		font-weight: 500;
+		line-height: 110%; /* 11px */
+		letter-spacing: -0.45px;
+	}
+	footer .footerContent ul li a {
+		font-size: 10px;
+		font-weight: 500;
+		line-height: 110%; /* 11px */
+		letter-spacing: -0.45px;
+	}
+	footer .footerContent ul li {
+		margin: -12px 0;
+	}
+	.container {
+		max-width: 395px;
+		margin: 0 auto;
+	}
+	.aboutUs::after {
+		width: 48px;
+		height: 47px;
+		left: calc(100% - 37px);
+		top: 158px;
+		background: #ffd700;
+	}
+	.info .infoContent .infoTitle {
+		color: #090909;
+		font-size: 20px;
+		font-weight: 400;
+		line-height: 21px; /* 105% */
+		letter-spacing: -1.8px;
+	}
+	.info .infoContent .infoText {
+		font-size: 15px;
+		font-style: italic;
+		font-weight: 300;
+		line-height: 110%; /* 16.5px */
+		letter-spacing: -0.675px;
+	}
+	header {
+		height: 113px;
+	}
+	header nav ul {
+		width: 100%;
+		flex-wrap: wrap;
+		justify-content: space-around;
+	}
+	header nav ul li {
+		margin-right: 0;
+		flex: 0 0 20%;
+	}
+	header nav ul li:nth-child(1) {
+		margin-bottom: 15px;
+		order: 1;
+	}
+	header nav ul li:nth-child(2) {
+		order: 3;
+	}
+	header nav ul li:nth-child(3) {
+		margin-bottom: 15px;
+		order: 2;
+	}
+	header nav ul li:nth-child(4) {
+		order: 4;
+	}
+	header .headerBtn {
+		display: none;
+	}
+	header .navbarMenu.col-md-6.col-lg-6 {
+		flex: 0 0 60%;
+	}
+	header .logo.col-md-2.col-lg-2 {
+		flex: 0 0 34%;
+	}
+	header .header .logo.col-md-2.col-lg-2 img {
+		width: 150%;
+		object-fit: cover;
+	}
+	header {
+		padding: 0 50px 0 0;
+	}
+	header .header {
+		padding: 18px;
+	}
+	.banner {
+		padding-bottom: 30px;
+	}
+	.banner .bannerImg img {
+		position: relative;
+		top: -40px;
+		width: 150%;
+		right: 150px;
+		object-fit: cover;
+	}
+	.banner .bannerImg .backImg img {
+		width: 80%;
+		object-fit: cover;
+		left: -100px;
+		top: 50px;
+	}
+	.banner .bannerImg::after {
+		width: 20.285px;
+		height: 21.754px;
+		left: -120px;
+		top: 76px;
+	}
+	.banner .bannerContent .bannerTitle {
+		margin-bottom: 120px;
+		max-width: 259px;
+		font-size: 30px;
+		font-weight: 300;
+		line-height: 100%; /* 30px */
+		letter-spacing: -2.4px;
+	}
+	.banner .text {
+		margin-left: 40px;
+		position: absolute;
+		width: 300px;
+		bottom: 50px;
+		left: 0;
+	}
+	.banner .bannerInfo::after {
+		top: 13px;
+		width: 72px;
+		height: 71px;
+		left: -72px;
+	}
+	.aboutUs .aboutContent.row {
+		display: flex;
+		flex-wrap: nowrap;
+	}
+	.aboutUs .aboutContent.row .img.col-md-3 {
+		right: 50px;
+		top: 50px;
+	}
+	.aboutUs .aboutContent.row .img.col-md-3 img {
+		width: 150px;
+		object-fit: cover;
+	}
+	.aboutUs .aboutContent.row .data.col-md-3 {
+		flex: 0 0 20%;
+	}
+	.aboutUs .aboutContent.row .textContent.col-md-6 {
+		flex: 0 0 78%;
+	}
+	.aboutUs .sectionTitle {
+		max-width: 297px;
+		font-size: 30px;
+	}
+	.aboutUs .aboutContent .data h1 {
+		font-size: 30px;
+		letter-spacing: 0;
+	}
+	.aboutUs .textContent h4 {
+		font-size: 20px;
+		font-weight: 400;
+		letter-spacing: -0.9px;
+	}
+	.aboutUs .textContent ul li {
+		font-size: 15px;
+		font-style: normal;
+		font-weight: 400;
+		line-height: 110%; /* 16.5px */
+		letter-spacing: -0.675px;
+	}
+	.aboutUs .aboutContent.row {
+		margin-bottom: 50px;
+	}
+	.aboutUs {
+		padding-top: 68px;
+	}
+	.aboutUs .sectionTitle {
+		margin-bottom: 20px;
+	}
+	.aboutUs .sectionTitle::after {
+		width: 59px;
+		height: 58px;
+		top: -40px;
+		left: -70px;
+	}
+	.notification {
+		padding: 20px 22.7px 20px 26.7px;
+	}
+	.notification::after {
+		width: 48px;
+		height: 47px;
+	}
+	.notification .notificationContent {
+		font-size: 15px;
+		font-style: normal;
+		font-weight: 400;
+		line-height: 100%; /* 15px */
+		letter-spacing: 1.5px;
+	}
+	.services .leftContent.col-6 {
+		margin-bottom: 39px;
+		flex: 0 0 100%;
+	}
+	.services .rightContnet.card.col-6 {
+		padding: 24px 15px 13.16px 15px;
+		flex: 0 0 100%;
+	}
+	.services .servicesContent .title {
+		font-size: 20px;
+		width: 100%;
+	}
+	.services .servicesContent .rightContnet .title {
+		max-width: 80%;
+		margin: 0 auto;
+		color: #131414;
+		text-align: center;
+		font-size: 20px;
+		font-weight: 400;
+		line-height: 100%; /* 20px */
+		letter-spacing: 2px;
+	}
+	.services .servicesContent p.info {
+		padding: 10px 0 0 0;
+		color: #000;
+		text-align: center;
+		font-size: 21px;
+		font-weight: 500;
+		line-height: 110%; /* 23.1px */
+		letter-spacing: -0.945px;
+	}
+	.services .servicesContent .cardBtn a {
+		color: #1b4a44;
+		font-size: 20px;
+		font-weight: 500;
+		line-height: 110%; /* 22px */
+		letter-spacing: -0.9px;
+		padding: 12px;
+	}
+	.working {
+		padding-top: 28px;
+	}
+	.working .sectionTitle h2 {
+		text-align: center;
+		font-size: 30px;
+		font-weight: 400;
+		line-height: 100%; /* 30px */
+		letter-spacing: 3px;
+		max-width: 85%;
+		margin: 0 auto 42px auto;
+	}
+	.working .card .cardInfo.col-lg-7 {
+		flex: 0 0 90%;
+		max-width: 100%;
+		margin-bottom: 20px;
+	}
+	.working .cardImg.col-lg-5 {
+		position: absolute;
+		left: 69%;
+		top: 30px;
+		max-width: 40%;
+	}
+	.working .cards .card img {
+		width: 100%;
+	}
+	.working .cards .card {
+		gap: 0;
+		padding: 17px 0 29.26px 28px;
+	}
+	.working .card .cardTitle {
+		max-width: 294px;
+		font-size: 20px;
+	}
+	.working .card .cardText {
+		max-width: 220px;
+		margin-top: -50px;
+		font-size: 13px;
+		font-weight: 500;
+		line-height: 110%; /* 14.3px */
+		letter-spacing: -0.585px;
+	}
+	.working .card .cardImgTitle.row {
+		max-width: 100%;
+	}
+	.working .card:nth-child(1) .cardImg {
+		top: 20px;
+	}
+	.working .card:nth-child(2) .cardImg {
+		top: 20px;
+	}
+	.working .card:nth-child(3) .cardImg {
+		top: 0px;
+	}
+	.working .card:nth-child(4) .cardImg {
+		top: 25px;
+	}
+	.working .card:nth-child(4) .cardImg img {
+		max-width: 80%;
+	}
+	.amenities .cardItem img {
+		display: none;
+	}
+	.amenities .cardItem h4 {
+		margin-bottom: 40px;
+		width: 100%;
+		font-size: 20px;
+		font-weight: 600;
+		line-height: 100%; /* 20px */
+	}
+	.amenities .amenitiesContent {
+		margin-bottom: 38px;
+	}
+	.amenities .amenitiesContent .cardItem:first-child {
+		margin-bottom: 10px;
+	}
+	.amenities .amenitiesContent .cardItem {
+		max-width: 192px;
+		padding: 23.7px 12px 52px 23.7px;
+	}
+	.amenities .cardItem p.cardInfo {
+		font-size: 12px;
+		font-weight: 500;
+		line-height: 110%; /* 13.2px */
+		letter-spacing: -0.54px;
+	}
+	.amenities .contentFirst {
+		flex: 0 0 49%;
+	}
+	.amenities .sectionBtn a {
+		max-width: 244px;
+		color: #1b4a44;
+		font-size: 20px;
+		font-weight: 500;
+		line-height: 110%; /* 22px */
+		letter-spacing: -0.9px;
+	}
+	.amenities {
+		padding-bottom: 67px;
+	}
+	footer::after {
+		width: 61px;
+		height: 60px;
+		left: -30px;
+	}
+	.banner .bannerBtn {
+		margin-left: 66px;
+		width: 268px;
+		position: relative;
+	}
+}
+
+@media (max-width: 430px) {
+}
+
+@media (max-width: 393px) {
+}
